@@ -1,0 +1,74 @@
+# Marvellous Packer Unpacker
+
+Marvellous Packer Unpacker is a Java-based application developed to understand and implement real-world file handling concepts. The project focuses on combining multiple files into a single packed file and restoring them back to their original form while maintaining data integrity and security.
+
+The application provides a graphical user interface built using Java Swing, allowing users to interact with the system easily without manually entering file paths. Users can select directories, create packed files, and unpack them through a simple interface. The system also displays unpacked files and allows viewing their contents directly within the application.
+
+During the packing process, each file is read, its metadata such as file name and size is stored, and the data is encrypted using AES encryption. This ensures that the contents remain secure. During unpacking, the encrypted data is decrypted using the same password and reconstructed into the original files inside the output directory.
+
+This project demonstrates practical implementation of file handling, encryption techniques, and GUI development. It also reflects structured coding practices and integration of backend logic with a user interface.
+
+## Features
+
+- Pack multiple files into a single file  
+- Unpack files back to their original format  
+- AES-based encryption for secure data handling  
+- Graphical user interface using Java Swing  
+- File chooser support for easy navigation  
+- Display and view unpacked file contents  
+
+## Technologies Used
+
+- Java  
+- Swing for GUI  
+- File Handling using Input and Output Streams  
+- AES Encryption  
+
+## How to Run
+
+Compile the project:
+javac -d . src/MarvellousPackerUnpacker/*.java
+
+Run the application:
+java MarvellousPackerUnpacker.GUI
+
+
+## Password Requirement
+
+The encryption uses AES, which requires a fixed key size. The password must be 16 characters long, and the same password must be used during unpacking to correctly retrieve the files.
+
+## Project Structure
+MarvellousPackerUnpacker/
+│
+├── src/
+│ └── MarvellousPackerUnpacker/
+│ ├── MarvellousPacker.java
+│ ├── MarvellousUnpacker.java
+│ ├── GUI.java
+│ └── Main.java
+│
+├── input/
+├── output/
+└── README.md
+
+
+## Learning Outcome
+
+This project helped in understanding:
+
+- File handling and binary data processing  
+- Encryption and decryption mechanisms  
+- GUI development using Swing  
+- Integration of application logic with user interface  
+- Writing structured and maintainable code  
+
+## Future Scope
+
+- Add file compression  
+- Improve user interface design  
+- Add progress indicators  
+- Support drag-and-drop functionality  
+
+## Author
+
+Divya Ahire
